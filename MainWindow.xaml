@@ -1,0 +1,41 @@
+﻿<Window
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:local="clr-namespace:Counter"
+    xmlns:UserComponents="clr-namespace:Counter.Views.UserComponents" x:Class="Counter.MainWindow"
+    mc:Ignorable="d"
+    Title="MainWindow" Height="450" Width="800"
+    Background="DarkSeaGreen"
+    >
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="70"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="20"/>
+        </Grid.RowDefinitions>
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+            <Menu>
+                <MenuItem Header="File" FontSize="16">
+                    <MenuItem Header="Exit"/>
+                </MenuItem>
+            </Menu>
+
+        </Grid>
+
+        <StackPanel Grid.Row="1">
+            <UserComponents:SimpleLogin CallToAction="Submit" ID="1"  />
+            <UserComponents:SimpleLogin CallToAction="ClickMe" ID="2" />
+            <UserComponents:SimpleLogin CallToAction="Send" ID="3" />
+            <UserComponents:SimpleLogin CallToAction="Update" ID="4"  />
+        </StackPanel>
+
+
+    </Grid>
+</Window>
